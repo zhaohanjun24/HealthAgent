@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HealthAgent</string>
+    <string name="welcome_message">Hello, start by filling out a simple medical profile, or skip and go to journal</string>
+    <string name="daily_analysis_prompt">Please analyze all information from the last 10 days and share any relevant conclusions or directions with the user.</string>
+</resources>
